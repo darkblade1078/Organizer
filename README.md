@@ -24,13 +24,13 @@ This tool is designed to organize manga or comic book chapters by:
 ## Usage
 
 ```bash
-python main.py <path_to_folder>
+python organize.py <path_to_folder>
 ```
 
 ### Example
 
 ```bash
-python main.py /path/to/manga/series
+python organize.py /path/to/manga/series
 ```
 
 ## File Structure
